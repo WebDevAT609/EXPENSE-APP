@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  background-color: #574964;
+}
+
+.main {
+  background-color: #9f8383;
+  width: 40vw;
+  /* border: 1px solid white; */
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+  flex-direction: column;
+  margin: 5px auto;
+  padding: 10px 5px;
+}
+#expense-form {
+  /* border: 1px solid black; */
+}
+input {
+  width: 100%;
+  height: 5vh;
+  font-size: 25px;
+  font-family: italic;
+  padding: 10px 10px;
+  border-radius: 8px;
+  margin: 10px 0;
+  background-color: #c8aaaa;
+  border: none;
+}
+
+input:focus {
+  outline: none;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+#submit {
+  background-color: #ffdab3;
+  font-size: 25px;
+  font-weight: bold;
+  width: 100%;
+  margin: 20px 0;
+  cursor: pointer;
+  border-radius: 10px;
+  border: none;
+  padding: 5px 10px;
+}
+#submit:active {
+  transform: scale(0.9);
+}
+ol {
+  font-size: 30px;
+  font-weight: bold;
+}
+li {
+  border: 1px solid black;
+  margin: 4px 0;
+  padding: 3px;
+  background-color: #ffdab3;
+  color: black;
+}
+h2 {
+  font-size: 40px;
+  margin-top: 10px;
+}
+#total {
+  color: #c8aaaa;
+  text-decoration: underline;
+}
+#delBtn {
+  background-color: red;
+  font-size: 25px;
+  padding: 0px 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+#delBtn:active {
+  transform: scale(0.9);
+}

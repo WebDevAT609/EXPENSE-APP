@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css">
+    <title>Expense App</title>
+  </head>
+  <body>
+    <div class="main">
+      <h1>Expense App</h1>
+      <form id="expense-form">
+        <input type="text" 
+       id="expense-title" placeholder="Enter Expense title" required />
+        <input type="number" id="amount" placeholder="Enter Expense amount" /> <br>
+        <button id="submit">Add</button>
+      </form>
+      <ol id="expense-list">
+    
+      </ol>
+      <h2>Total: <span id="total">0</span></h2>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
